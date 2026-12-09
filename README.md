@@ -1,9 +1,13 @@
 # Aggiornare le note Garmin dal telefono
 
-Il testo sorgente da modificare è in `note/Teoria dell' allenamento.txt`.
-La cartella `note/` contiene i testi da modificare. `index.json`, `notes/` e
-`.nojekyll` sono generati automaticamente per il sito pubblicato e non vanno
-aggiunti o modificati nel repository.
+I testi sorgente da modificare sono i file `.txt` dentro `note/`. Puoi usare
+sottocartelle come categorie e sottocategorie: per esempio
+`note/Fisica/Elettrostatica.txt` e `note/Ginnastica/Lo sport/Allenamento.txt`.
+Sull'orologio appariranno menu `Fisica > Elettrostatica` e
+`Ginnastica > Lo sport > Allenamento`.
+
+`index.json`, `notes/` e `.nojekyll` vengono generati automaticamente per il
+sito pubblicato e non vanno aggiunti o modificati nel repository.
 
 ## Prima configurazione
 
@@ -19,5 +23,5 @@ origine di pubblicazione.
 4. In **Actions**, controlla che **Publish notes to GitHub Pages** termini
    correttamente. Al termine, GitHub Pages pubblica la nota aggiornata.
 
-Per aggiungere una nota, crea un nuovo file `.txt` dentro `note/`. Il nome del
-file diventa il titolo mostrato nell'app.
+Il nome del file `.txt` diventa il titolo mostrato nell'app. I file `.txt`
+direttamente in `note/` rimangono note senza categoria.

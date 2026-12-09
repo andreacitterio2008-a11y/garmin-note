@@ -1,10 +1,5 @@
 #!/usr/bin/env python3
-"""
-Trasforma i file .txt della cartella 'note' in pagine JSON per l'app Garmin.
-
-Uso:   python3 tools/prepara_note.py [cartella_note] [cartella_output]
-Default: note/  ->  docs/   (docs/ e' la cartella che pubblichi con GitHub Pages)
-"""
+"""Trasforma i file .txt in note JSON, mantenendo le cartelle come categorie."""
 import json
 import re
 import shutil
@@ -42,10 +37,21 @@ def split_pages(text, limit=PAGE_CHARS):
     return pages
 
 
+def add_note(tree, folders, note):
+    current = tree
+    for title in folders:
+        folder = next((item for item in current["folders"] if item["t"] == title), None)
+        if folder is None:
+            folder = {"kind": "folder", "t": title, "folders": [], "notes": []}
+            current["folders"].append(folder)
+        current = folder
+    current["notes"].append(note)
+
+
 def main():
     src = Path(sys.argv[1] if len(sys.argv) > 1 else "note")
     out = Path(sys.argv[2] if len(sys.argv) > 2 else "docs")
-    files = sorted(src.glob("*.txt"))
+    files = sorted(src.rglob("*.txt"), key=lambda f: f.relative_to(src).as_posix().casefold())
     if not files:
         sys.exit(f"Nessun file .txt in '{src}'")
 
@@ -54,10 +60,13 @@ def main():
         shutil.rmtree(notes_dir)
     notes_dir.mkdir(parents=True)
 
-    index, used = [], set()
+    index = {"folders": [], "notes": []}
+    used = set()
     for f in files:
         title = f.stem
-        base = slug(title)
+        relative = f.relative_to(src)
+        key = relative.with_suffix("").as_posix()
+        base = slug(key)
         nid, k = base, 2
         while nid in used:
             nid, k = f"{base}-{k}", k + 1
@@ -69,11 +78,16 @@ def main():
         for n, p in enumerate(pages):
             (d / f"{n}.json").write_text(
                 json.dumps({"t": p}, ensure_ascii=False), encoding="utf-8")
-        index.append({"id": nid, "t": title, "p": len(pages)})
-        print(f"{title}: {len(pages)} pagine")
+        add_note(index, relative.parts[:-1], {
+            "kind": "note",
+            "id": nid,
+            "t": title,
+            "p": len(pages)
+        })
+        print(f"{relative.as_posix()}: {len(pages)} pagine")
 
     (out / "index.json").write_text(
-        json.dumps({"notes": index}, ensure_ascii=False), encoding="utf-8")
+        json.dumps(index, ensure_ascii=False), encoding="utf-8")
     (out / ".nojekyll").write_text("")
     print(f"\nFatto. Pubblica la cartella '{out}' su GitHub Pages.")
 
