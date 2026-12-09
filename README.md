@@ -1,8 +1,9 @@
 # Aggiornare le note Garmin dal telefono
 
 Il testo sorgente da modificare è in `note/Teoria dell' allenamento.txt`.
-Non modificare a mano `index.json` o i file dentro `notes/`: vengono generati
-automaticamente.
+La cartella `note/` contiene i testi da modificare. `index.json`, `notes/` e
+`.nojekyll` sono generati automaticamente per il sito pubblicato e non vanno
+aggiunti o modificati nel repository.
 
 ## Prima configurazione
 
