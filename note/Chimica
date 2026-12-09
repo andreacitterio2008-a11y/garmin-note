@@ -1,0 +1,227 @@
+Chimica C3 – Regole ed esempi
+Alcoli, eteri, aldeidi e chetoni, acidi carbossilici, esteri
+1. ALCOLI (R–OH)
+Nome
+Alcano con la -o finale sostituita da -olo. Il numero dell'OH deve essere il più basso possibile.
+CH₃–OH                         metanolo
+CH₃–CH₂–OH                     etanolo
+CH₃–CH₂–CH₂–OH                 1-propanolo
+CH₃–CH(OH)–CH₃                 2-propanolo
+CH₃–CH(Br)–C(OH)(CH₃)–CH₃      3-bromo-2-metil-2-butanolo
+CH₃–CH(OH)–CH₂–C(Cl)(CH₃)–CH₃  4-cloro-4-metil-2-pentanolo
+CH₃–C(F)(OH)–CH(C₂H₅)–CH₂–CH(CH₃)–CH₃   3-etil-2-fluoro-5-metil-2-esanolo
+Classificazione
+Guarda il carbonio che porta l'OH:
+• Primario: R–CH₂–OH (il C ha 1 carbonio attaccato)
+• Secondario: R–CH(OH)–R' (2 carboni)
+• Terziario: R₃C–OH (3 carboni)
+Esempi: 1-butanolo primario, 2-butanolo secondario, 2-metil-2-propanolo terziario.
+Come si scrive la formula da un nome
+1.  Disegna la catena di C (es. but- = 4 C) e numerali.
+2.  Metti l'OH sul C indicato.
+3.  Aggiungi i sostituenti.
+4.  Completa con gli H (ogni C ha 4 legami).
+Esempio: 3-bromo-2-metil-2-butanolo: C₁–C₂–C₃–C₄; OH e CH₃ sul C₂, Br sul C₃ → CH₃–C(OH)(CH₃)–CHBr–CH₃.
+Sintesi degli alcoli
+1. Idratazione di un alchene (+ H₂O, ambiente acido H⁺). Segue Markovnikov: l'OH va sul C del doppio legame che ha meno H.
+CH₃–CH=CH₂ + H₂O  →  CH₃–CH(OH)–CH₃      2-propanolo (secondario)
+(CH₃)₂C=CH₂ + H₂O →  (CH₃)₃C–OH           2-metil-2-propanolo (terziario)
+CH₂=CH₂ + H₂O     →  CH₃–CH₂–OH           etanolo (l'unico caso primario)
+Alchene monosostituito → alcol secondario. Alchene disostituito → alcol terziario.
+2. Riduzione di aldeidi e chetoni ([H], con LiAlH₄ o NaBH₄). Il C=O diventa C–OH.
+R–CHO  →[H]→  R–CH₂–OH            aldeide → alcol PRIMARIO
+R–CO–R' →[H]→ R–CH(OH)–R'         chetone → alcol SECONDARIO
+
+CH₃–CHO →[H]→ CH₃–CH₂–OH          etanale → etanolo
+CH₃–CO–CH₃ →[H]→ CH₃–CH(OH)–CH₃   propanone → 2-propanolo
+Il NaBH₄ non tocca il doppio legame C=C:
+CH₃–CH=CH–CHO →[NaBH₄]→ CH₃–CH=CH–CH₂OH     2-butenale → 2-buten-1-olo
+Reazioni
+A) Rottura del legame O–H (alcol + metallo alcalino) → alcossido + H₂
+2 RO–H + 2 Me → 2 RO–Me + H₂↑
+
+2 CH₃CH₂OH + 2 Na → 2 CH₃CH₂ONa + H₂       etossido di sodio
+2 CH₃OH + 2 K → 2 CH₃OK + H₂               metossido di potassio
+Nome dell'alcossido: radice dell'alcol + -ossido di + nome del metallo.
+B) Ossidazione (ossidante [O], ambiente acido)
+Alcol
+Prodotto
+Primario
+aldeide (se controllata), poi acido carbossilico
+Secondario
+chetone (si ferma)
+Terziario
+non si ossida (nessun H sul C–OH)
+R–CH₂–OH →[O]→ R–CHO →[O]→ R–COOH
+R–CH(OH)–R' →[O]→ R–CO–R'
+
+CH₃CH₂CH₂CH₂OH →[O]→ CH₃CH₂CH₂CHO          1-butanolo → butanale
+                       →[O]→ CH₃CH₂CH₂COOH   → acido butanoico
+CH₃–CH(OH)–CH₂CH₂CH₃ →[O]→ CH₃–CO–CH₂CH₂CH₃   2-pentanolo → 2-pentanone
+Numeri di ossidazione del C legato all'OH: alcol primario −1, aldeide +1, acido +3. Ossidare = aumentano gli O (o diminuiscono gli H) sul carbonio.
+2. ETERI (R–O–R')
+Struttura e nome
+O legato a due gruppi alchilici (o arilici). Angolo C–O–C circa 110°.
+Nome comune: i due gruppi in ordine alfabetico + "etere".
+CH₃–O–CH₃              dimetil etere   (simmetrico)
+CH₃CH₂–O–CH₂CH₃        dietil etere    (simmetrico)
+CH₃–O–CH₂CH₃           etil metil etere (asimmetrico)
+• Simmetrico: i due gruppi sono uguali.
+• Asimmetrico: i due gruppi sono diversi.
+Sintesi
+1. Disidratazione intermolecolare di due alcoli primari (H₂SO₄ conc., 140 °C) → etere simmetrico + H₂O.
+2 R–OH →[H⁺, 140 °C]→ R–O–R + H₂O
+2 CH₃CH₂OH → CH₃CH₂–O–CH₂CH₃ + H₂O      dietil etere
+(se i due alcol sono diversi si ottiene però una miscela: il metodo si usa per i simmetrici)
+2. Sintesi di Williamson (SN2) → etere asimmetrico. Alcossido + alogenuro alchilico primario.
+R–O⁻Me⁺ + R'–X → R–O–R' + MeX
+
+CH₃CH₂CH₂CH₂O⁻Na⁺ + CH₃–I → CH₃CH₂CH₂CH₂–O–CH₃ + NaI
+butossido di sodio + iodometano → butil metil etere
+Per scegliere i reagenti: il gruppo che sta dalla parte dell'alcossido è quello che viene dall'alcol (RO⁻), quello dall'altra parte viene dall'alogenuro primario (R'–X).
+3. ALDEIDI E CHETONI (gruppo C=O, carbonile)
+• Aldeide: R–CHO (C=O all'estremità della catena, legato a un H)
+• Chetone: R–CO–R' (C=O dentro la catena, legato a 2 C)
+Nome aldeidi
+Alcano con la -o sostituita da -ale. Il CHO è sempre C1, quindi non serve il numero.
+H–CHO                  metanale (formaldeide)
+CH₃–CHO                etanale (acetaldeide)
+CH₃CH₂CHO              propanale
+CH₃CH₂CH₂CHO           butanale
+CH₃–CH(Cl)–CH₂–CHO     3-clorobutanale
+OHC–C(CH₃)₂–CHCl–CH₂–CH₃   3-cloro-2,2-dimetilpentanale
+CH₃–CH(OH)–CHO         2-idrossipropanale
+ClCH₂–CH(OH)–CH(CH₃)–CHO   4-cloro-2-idrossi-3-metilbutanale
+HOCH₂–CH(OH)–CHO       2,3-diidrossipropanale
+Se c'è un OH nella catena, il carbonile ha la priorità: l'OH diventa il sostituente idrossi-.
+Nome chetoni
+Alcano con la -o sostituita da -one. Numera dal lato più vicino al C=O.
+CH₃–CO–CH₃                    propanone (acetone), niente numero
+CH₃–CO–CH₂CH₃                 butanone, niente numero
+CH₃–CO–CH₂CH₂CH₃             2-pentanone
+CH₃–CH₂–CO–CH₂–CH₃            3-pentanone
+CH₃–CH(CH₃)–CH₂–CO–CH₃        4-metil-2-pentanone
+CH₃–CO–CHCl–C(CH₃)₂–CH₂–CH₃   3-cloro-4,4-dimetil-2-esanone
+Il numero serve dal pentanone in poi (isomeria di posizione): 2-pentanone e 3-pentanone sono due isomeri.
+Sintesi
+1. Ossidazione di alcol primario → aldeide. Ossidazione di alcol secondario → chetone.
+CH₃CH₂OH →[O]→ CH₃CHO
+CH₃–CH(OH)–CH₃ →[O]→ CH₃–CO–CH₃
+L'aldeide si ossida facilmente ad acido: per fermarsi all'aldeide servono condizioni controllate.
+2. Idratazione di un alchino terminale (H₂O, H⁺, Hg²⁺, Markovnikov) → chetone.
+CH₃–(CH₂)₅–C≡CH + H₂O →[H⁺, Hg²⁺]→ CH₃–(CH₂)₅–CO–CH₃     1-ottino → 2-ottanone
+CH₃–C≡CH + H₂O → CH₃–CO–CH₃                                propino → propanone
+Reattività
+Il C δ+ del carbonile è attaccato dai nucleofili. Le aldeidi sono più reattive dei chetoni: nei chetoni c'è più ingombro sterico e due gruppi alchilici donatori che riducono la δ+ del C.
+A) Addizione nucleofila di alcol (H⁺ catalizzatore, reversibile)
+aldeide + R–OH  ⇌  EMIACETALE   (stesso C con –OH e –OR)
+chetone + R–OH  ⇌  EMICHETALE
+emiacetale + R–OH →[H⁺]→ ACETALE + H₂O    (stesso C con due –OR)
+emichetale + R–OH →[H⁺]→ CHETALE + H₂O
+Esempio: CH₃–CHO + CH₃OH ⇌ CH₃–CH(OH)(OCH₃) (emiacetale) → con altro CH₃OH → CH₃–CH(OCH₃)₂ + H₂O (acetale).
+È una reazione reversibile: per spingerla a destra si usa grande eccesso di alcol o si toglie l'acqua. In sostanza l'–OH dell'emiacetale è sostituito da –OR (sostituzione nucleofila).
+B) Riduzione ([H]) → alcoli (vedi sezione alcoli).
+aldeide → alcol primario
+chetone → alcol secondario
+C) Ossidazione: solo le aldeidi si ossidano → acido carbossilico. I chetoni non si ossidano (servirebbe rompere un legame C–C).
+R–CHO →[O]→ R–COOH
+CH₃–CHO →[O]→ CH₃–COOH        etanale → acido etanoico (acido acetico)
+D) Reattivo di Fehling (riconosce le aldeidi): gli ioni Cu²⁺ (azzurri) si riducono a Cu₂O, un precipitato rosso mattone; l'aldeide diventa anione carbossilato. I chetoni non reagiscono.
+R–CHO + 2 Cu²⁺ + 5 OH⁻ → R–COO⁻ + Cu₂O↓ + 3 H₂O
+Il reattivo di Tollens funziona allo stesso modo (specchio d'argento).
+4. ACIDI CARBOSSILICI (R–COOH)
+Il gruppo carbossile –COOH = carbonile (C=O) + ossidrile (–OH) sullo stesso C.
+Nome
+"Acido" + alcano con la -o sostituita da -oico. Il COOH è sempre C1.
+Formula
+Nome IUPAC
+Nome comune
+H–COOH
+acido metanoico
+acido formico
+CH₃–COOH
+acido etanoico
+acido acetico
+CH₃CH₂–COOH
+acido propanoico
+acido propionico
+CH₃(CH₂)₂–COOH
+acido butanoico
+acido butirrico
+CH₃(CH₂)₃–COOH
+acido pentanoico
+acido valerico
+CH₃(CH₂)₄–COOH
+acido esanoico
+acido capronico
+Con sostituenti
+Il carbossile ha la priorità su tutto. OH diventa idrossi-, C=O diventa osso-.
+CH₃–CHBr–COOH                   acido 2-bromopropanoico  (comune: acido α-bromopropionico)
+CH₃–CH(OH)–CH₂–COOH             acido 3-idrossibutanoico (comune: β-idrossibutirrico)
+CH₃–CO–CH₂–CHBr–COOH            acido 2-bromo-4-ossopentanoico
+Nei nomi comuni la posizione si indica con le lettere greche (α = C accanto al COOH, poi β, γ…).
+Acidi insaturi
+Si indica la posizione del doppio legame:
+CH₂=CH–COOH                     acido 2-propenoico
+CH₃–CHCl–C(CH₃)=CH–COOH         acido 4-cloro-3-metil-2-pentenoico
+Sintesi
+Ossidazione di un alcol primario (o di un'aldeide) con ossidante forte in ambiente acido:
+R–CH₂–OH →[O]→ R–CHO →[O]→ R–COOH
+CH₃CH₂CH₂OH →[O]→ CH₃CH₂CHO →[O]→ CH₃CH₂COOH
+1-propanolo → propanale → acido propanoico
+Il numero di ossidazione del C aumenta: −1 → +1 → +3.
+Proprietà fisiche
+• Primi 4 termini liquidi, i superiori solidi.
+• Formano legami H forti (anche tra due molecole, dimeri): punti di ebollizione più alti degli alcoli con massa simile.
+• I primi 4 termini sono solubili in acqua. La solubilità diminuisce con la massa molecolare (prevale la parte idrofoba R).
+6. SCHEMA RIASSUNTIVO DEI PASSAGGI
+Da
+Reagente
+A
+Alchene
+H₂O, H⁺ (Markovnikov)
+Alcol (secondario/terziario; solo etene → primario)
+Aldeide
+[H]
+Alcol primario
+Chetone
+[H]
+Alcol secondario
+Alcol primario
+[O]
+Aldeide → Acido carbossilico
+Alcol secondario
+[O]
+Chetone
+Alcol terziario
+[O]
+Nessuna reazione
+Alchino terminale
+H₂O, H⁺, Hg²⁺
+Chetone
+Alcol
+Na o K
+Alcossido + H₂
+2 Alcol primari
+H₂SO₄, 140 °C
+Etere simmetrico + H₂O
+Alcossido + R'X primario
+–
+Etere asimmetrico (Williamson)
+Aldeide/chetone + alcol
+H⁺
+Emiacetale/emichetale → acetale/chetale
+Aldeide
+[O]
+Acido carbossilico (il chetone no)
+Aldeide
+Fehling
+Cu₂O rosso mattone (il chetone no)
+Acido + alcol
+H⁺
+Estere + H₂O
+Controlli veloci negli esercizi
+1.  Ogni C ha 4 legami: conta gli H.
+2.  [O] = ossidazione, [H] = riduzione.
+3.  Riconosci il tipo di alcol (1°, 2°, 3°) prima di ossidare.
+4.  Nel nome il gruppo principale decide suffisso e numerazione (acido > estere > aldeide > chetone > alcol).
