@@ -1,3 +1,353 @@
+
+NOTA 1 – Gruppi e nomenclatura
+
+PRIORITA
+
+COOH > COOR > CHO > CO chetonico > OH > doppi/tripli legami > sostituenti.
+
+Ordine alfabetico: ignora di, tri, tetra.
+
+Numero di carboni: 1 met, 2 et, 3 prop, 4 but, 5 pent, 6 es, 7 ept, 8 ott, 9 non, 10 dec.
+
+Legami: -ano, -ene, -ino.
+
+ALCOLI
+
+R-OH
+
+Suffisso: -olo. Numero minimo a OH.
+
+Es: CH3-CH(OH)-CH3 = 2-propanolo.
+
+* Primario: R-CH2OH
+* Secondario: R-CH(OH)-R’
+* Terziario: R3C-OH
+
+ALDEIDI
+
+R-C(=O)-H
+
+Suffisso: -ale. CHO = C1.
+
+Es: CH3-CH2-CHO = propanale.
+
+CHETONI
+
+R-C(=O)-R'
+
+Suffisso: -one. Numero minimo a C=O.
+
+Es: CH3-CO-CH2-CH3 = 2-butanone.
+
+ACIDI CARBOSSILICI
+
+R-C(=O)-OH
+
+Suffisso: acido …-oico. COOH = C1.
+
+Es: CH3-CH2-COOH = acido propanoico.
+
+OH come sostituente: idrossi-.
+
+C=O chetonico come sostituente: osso-.
+
+ACIDO LAURICO
+
+Acido dodecanoico (12 C).
+
+CH3-(CH2)10-COOH
+
+Saturo.
+
+ACIDO OLEICO
+
+Acido cis-9-ottadecenoico (18 C).
+
+CH3-(CH2)7-CH=CH-(CH2)7-COOH
+
+Insaturo.
+
+GRASSI SATURI E INSATURI
+
+Saturi: nessun C=C nella catena.
+
+Insaturi: almeno un C=C nella catena.
+
+TRIGLICERIDI
+
+Glicerolo (1,2,3-propantriolo):
+
+CH2-OH
+ |
+CH -OH
+ |
+CH2-OH
+
+Trigliceride:
+
+CH2-O-CO-R1
+ |
+CH -O-CO-R2
+ |
+CH2-O-CO-R3
+
+Tre legami estere.
+
+Saturo: nessun C=C nelle code.
+
+Insaturo: almeno un C=C nelle code.
+
+ETERI
+
+R-O-R'
+
+Nomenclatura: -ossi + -ano.
+
+Catena corta: metossi, etossi, propossi, butossi.
+
+Catena lunga: alcano.
+
+Es: CH3-O-CH2CH3 = metossietano.
+
+ESTERI
+
+R-C(=O)-O-R'
+
+Nomenclatura: -oato di -ile.
+
+Conta il C=O nella parte acida.
+
+Es: CH3-COO-CH2CH3 = etanoato di etile.
+
+BENZENE
+
+Fenile: C6H5-
+
+Benzile: C6H5-CH2-
+
+Orto: 1,2.
+
+Meta: 1,3.
+
+Para: 1,4.
+
+CIS/TRANS
+
+Due gruppi diversi su ciascun C del doppio legame.
+
+Cis: gruppi uguali dalla stessa parte.
+
+Trans: gruppi uguali da parti opposte.
+
+NOTA 2 – Tutte le reazioni
+
+OSSIDAZIONE O
+
+Alcol primario -> aldeide
+
+R-CH2OH + [O] -> R-CHO + H2O
+
+Es:
+
+CH3CH2OH + O -> CH3CHO + H2O
+
+Aldeide -> acido carbossilico
+
+R-CHO + [O] -> R-COOH
+
+Es:
+
+CH3CHO + O -> CH3COOH
+
+Alcol secondario -> chetone
+
+R-CH(OH)-R' + [O] -> R-CO-R' + H2O
+
+Es:
+
+CH3CH(OH)CH3 + O -> CH3COCH3 + H2O
+
+Alcol terziario e chetone: nessuna ossidazione ordinaria.
+
+RIDUZIONE H
+
+Aldeide -> alcol primario
+
+R-CHO + 2[H] -> R-CH2OH
+
+Es:
+
+CH3CHO + 2H -> CH3CH2OH
+
+Chetone -> alcol secondario
+
+R-CO-R' + 2[H] -> R-CH(OH)-R'
+
+Es:
+
+CH3COCH3 + 2H -> CH3CH(OH)CH3
+
+Acido -> alcol primario (riducente adatto)
+
+R-COOH + 4[H] -> R-CH2OH + H2O
+
+Es:
+
+CH3COOH + 4H -> CH3CH2OH + H2O
+
+ADDIZIONE
+
+Alchene + H2O -> alcol
+
+Es:
+
+CH3-CH=CH2 + H2O
+-> CH3-CH(OH)-CH3
+
+Alchene + HX -> alogenuro
+
+Es:
+
+CH3-CH=CH2 + HBr
+-> CH3-CHBr-CH3
+
+Markovnikov: H al carbonio con piu H, OH o X all’altro.
+
+Alchene + X2 -> dialogenuro
+
+Es:
+
+CH3-CH=CH2 + Br2
+-> CH3-CHBr-CH2Br
+
+Alchino terminale + H2O -> chetone
+
+R-C#CH + H2O
+-> R-C(OH)=CH2
+-> R-CO-CH3
+
+Es:
+
+CH3-C#CH + H2O -> CH3-CO-CH3
+
+Condizioni: H+, Hg2+.
+
+Eccezione: etino -> etanale.
+
+SOSTITUZIONE NUCLEOFILA
+
+Alogenuro + acqua -> alcol
+
+R-X + H2O -> R-OH + HX
+
+Es:
+
+CH3CH2Br + H2O -> CH3CH2OH + HBr
+
+Alogenuro + OH- -> alcol
+
+R-X + OH- -> R-OH + X-
+
+Es:
+
+CH3CH2Br + OH- -> CH3CH2OH + Br-
+
+Alcol + HX -> alogenuro
+
+R-OH + HX -> R-X + H2O
+
+Es:
+
+(CH3)3COH + HBr -> (CH3)3CBr + H2O
+
+Alogenuro + alcol -> etere
+
+R-X + R'OH -> R-O-R' + HX
+
+Es:
+
+(CH3)3CBr + CH3CH2OH -> (CH3)3COCH2CH3 + HBr
+
+Schema formale; fluoruri poco reattivi.
+
+DISIDRATAZIONE
+
+Due alcoli -> etere
+
+2 R-OH -> R-O-R + H2O
+
+Es:
+
+2 CH3CH2OH -> CH3CH2-O-CH2CH3 + H2O
+
+EMIACETALE
+
+Aldeide + alcol -> emiacetale
+
+R-CHO + R'OH
+<-> R-CH(OH)-OR'
+
+Es:
+
+CH3CHO + CH3OH CH3CH(OH)OCH3
+
+Non si elimina H2O.
+
+ESTERIFICAZIONE
+
+Acido + alcol -> estere + acqua
+
+R-COOH + R'OH
+<-> R-COO-R' + H2O
+
+Es:
+
+CH3COOH + CH3CH2OH CH3COOCH2CH3 + H2O
+
+Etanoato di etile.
+
+FORMAZIONE DEI TRIGLICERIDI
+
+Glicerolo + 3 acidi grassi -> trigliceride + 3 H2O
+
+CH2-OH + HO-CO-R1
+ |
+CH -OH + HO-CO-R2
+ |
+CH2-OH + HO-CO-R3
+         |
+         v
+CH2-O-CO-R1
+ |
+CH -O-CO-R2
+ |
+CH2-O-CO-R3
++ 3 H2O
+
+Esempio con acido laurico:
+
+CH2-O-CO-(CH2)10-CH3
+ |
+CH -O-CO-(CH2)10-CH3
+ |
+CH2-O-CO-(CH2)10-CH3
++ 3 H2O
+
+Prodotto: trilaurina (trigliceride saturo).
+
+CH₂–OH                      CH₂–ONO₂
+|                           |
+CH–OH   + 3 HNO₃   →       CH–ONO₂   + 3 H₂O
+|                           |
+CH₂–OH                      CH₂–ONO₂
+
+glicerolo   acido nitrico   nitroglicerina
+(1,2,3-propantriolo)        (trinitrato di glicerile)
+
+
+
+
+
 Chimica C3 – Regole ed esempi
 Alcoli, eteri, aldeidi e chetoni, acidi carbossilici, esteri
 1. ALCOLI (R–OH)
