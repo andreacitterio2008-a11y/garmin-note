@@ -1,0 +1,143 @@
+1. Flusso del campo magnetico
+Il flusso misura quante linee di campo attraversano una superficie.
+Φ = B · A · cos θ  (unità: weber, Wb = T·m²)
+θ è l'angolo tra B e la normale alla superficie (non la superficie stessa).
+θ = 0°: flusso massimo (Φ = BA). θ = 90°: flusso nullo.
+Il flusso può variare in tre modi: cambia B, cambia l'area A, cambia l'angolo θ.
+2. Legge di Faraday-Neumann-Lenz
+Una variazione di flusso genera una forza elettromotrice (fem) indotta.
+Valore medio: ε = − ΔΦ/Δt
+Valore istantaneo: ε(t) = − dΦ/dt
+Bobina di N spire: ε = − N · dΦ/dt
+Legge di Lenz (il segno meno): la corrente indotta ha un verso tale che il suo campo magnetico si oppone alla variazione di flusso che l'ha generata. È la conservazione dell'energia: se fosse concorde, otterresti energia dal nulla.
+Se il flusso aumenta, il campo indotto è opposto a B.
+Se il flusso diminuisce, il campo indotto è concorde a B.
+Corrente indotta: i = ε/R. Carica che attraversa il circuito: q = ΔΦ/R.
+Sbarretta in movimento (fem cinetica)
+Sbarra di lunghezza l, velocità v, perpendicolari a B:
+ε = B · l · v
+Corrente: i = Blv/R
+Forza frenante (Lenz): F = B²l²v/R
+Potenza dissipata: P = ε²/R = F·v (il lavoro meccanico diventa calore)
+Deriva dalla forza di Lorentz sulle cariche della sbarra: qvB = qE, con ε = E·l.
+Correnti di Foucault (parassite)
+In un conduttore massiccio immerso in un flusso variabile nascono correnti a vortice. Frenano il moto (freni magnetici) e scaldano (piani a induzione). Nei trasformatori si usano nuclei laminati per ridurle.
+Campo elettrico indotto
+Un flusso variabile crea un campo elettrico non conservativo, a linee chiuse: la sua circuitazione vale −dΦ/dt. È il legame con le equazioni di Maxwell e le onde elettromagnetiche.
+3. Autoinduzione
+Una bobina percorsa da corrente variabile induce una fem su se stessa.
+Flusso autoconcatenato: Φ = L · i
+Fem autoindotta: ε = − L · Δi/Δt, oppure ε = − L · di/dt
+L = induttanza, in henry (H = V·s/A). Dipende da geometria e materiale.
+Solenoide ideale: L = μ₀ · N² · A / l (N spire, sezione A, lunghezza l). Con un nucleo di materiale al posto di μ₀ si usa μ = μ₀μᵣ.
+Energia immagazzinata nell'induttore: U = ½ · L · i²
+Densità di energia del campo magnetico: u = B²/(2μ₀)
+L'induttore si oppone alle variazioni di corrente, non alla corrente in sé: è l'"inerzia" del circuito.
+4. Mutua induzione
+Due circuiti accoppiati: la corrente variabile nel primo genera un flusso variabile nel secondo.
+ε₁ = − M · Δi₂/Δt  (fem nel circuito 1 dovuta a i₂)
+ε₂ = − M · Δi₁/Δt  (fem nel circuito 2 dovuta a i₁)
+Con le derivate: ε = − M · di/dt
+M = coefficiente di mutua induzione (henry). Vale M = k·√(L₁L₂), con 0 ≤ k ≤ 1.
+Nei tuoi appunti controlla gli indici: la fem di un circuito dipende dalla corrente dell'altro.
+5. Circuito RL: extracorrenti
+Con R in serie a L la corrente non cambia istantaneamente.
+Costante di tempo: τ = L/R
+Chiusura (extracorrente di chiusura): i(t) = i_max · (1 − e^(−t/τ)), con i_max = V/R. La corrente sale da 0 a V/R.
+Apertura (extracorrente di apertura): i(t) = i_max · e^(−t/τ). La corrente scende da i_max a 0.
+Dopo t = τ la corrente ha raggiunto il 63% del valore finale (in chiusura), oppure è scesa al 37% (in apertura). Dopo circa 5τ il transitorio è finito. Con L grande o R piccola il transitorio è più lento.
+6. Grandezze alternate sinusoidali
+Pulsazione: ω = 2πf = 2π/T (rad/s)
+Frequenza: f = 1/T (Hz)
+Corrente: i(t) = I_max · sin(ωt + φ)
+Tensione: v(t) = V_max · sin(ωt + φ)
+φ è la fase iniziale, ωt + φ è la fase.
+Valori efficaci: sono i valori della grandezza continua che dissipa la stessa potenza su una resistenza.
+I_eff = I_max/√2 ≈ 0,707·I_max
+V_eff = V_max/√2 ≈ 0,707·V_max
+Gli strumenti (e i 230 V di casa) indicano i valori efficaci. Il picco in casa è 230·√2 ≈ 325 V.
+Potenza su una resistenza: P = V²/R = R·I² = V·I, con V = R·I. In alternata la potenza istantanea oscilla. Quella media si calcola con i valori efficaci: P_media = R·I_eff².
+7. L'alternatore
+Una spira (o N spire) di area A ruota con velocità angolare ω in un campo B uniforme.
+Flusso: Φ(t) = B·A·cos(ωt)
+Fem indotta: ε(t) = N·B·A·ω · sin(ωt) = ε_max · sin(ωt)
+ε_max = N·B·A·ω = 2π·f·N·B·A
+La fem è massima quando il flusso è zero (spira parallela a B, variazione massima) ed è zero quando il flusso è massimo. Per aumentare ε_max servono più spire, un campo più forte, un'area maggiore o una rotazione più veloce.
+8. Elementi circuitali in alternata
+Elemento
+Relazione V–I
+Resistenza / reattanza
+Sfasamento
+R resistore
+v(t) = R·i(t)
+R
+in fase
+L induttore
+v(t) = L·di/dt
+X_L = ωL = 2πfL
+V anticipa I di π/2
+C condensatore
+i(t) = C·dv/dt
+X_C = 1/(ωC) = 1/(2πfC)
+V ritarda su I di π/2
+Induttore: X_L cresce con f. Lascia passare bene le basse frequenze. In continua (f = 0) è come un filo.
+Condensatore: X_C diminuisce con f. Blocca la continua (X_C → ∞) e lascia passare le alte frequenze.
+Le reattanze si misurano in ohm ma non dissipano potenza media: scambiano energia con il circuito.
+9. Circuito RLC in serie
+Impedenza: Z = √( R² + (X_L − X_C)² )  (ohm)
+Legge di Ohm generalizzata: V_eff = Z·I_eff e V_max = Z·I_max
+Tensione ai capi dei componenti: V_max = √( V_R² + (V_L,max − V_C,max)² )
+Angolo di sfasamento: tan φ = (X_L − X_C)/R
+Come leggere φ:
+X_L > X_C → φ > 0: circuito induttivo, la tensione anticipa la corrente.
+X_L < X_C → φ < 0: circuito capacitivo, la tensione ritarda sulla corrente.
+X_L = X_C → φ = 0: circuito puramente resistivo.
+Nel diagramma dei fasori V_R è in fase con I, V_L è 90° avanti e V_C è 90° indietro. Per questo L e C si sottraggono: sono opposti.
+10. Risonanza e suo grafico
+Condizione di risonanza: X_L = X_C, cioè ωL = 1/(ωC).
+Pulsazione di risonanza: ω₀ = 1/√(LC)
+Frequenza di risonanza: f₀ = 1/(2π√(LC))
+Il grafico che trovi sul libro ha la frequenza f sull'asse orizzontale. Ecco il disegno, con in alto le reattanze e l'impedenza, in basso la corrente.
+Come leggere il grafico
+Grafico in alto (reattanze e impedenza):
+X_L = ωL è una retta crescente (blu).
+X_C = 1/(ωC) è un'iperbole decrescente (arancione). Le due curve si incrociano proprio in f₀.
+L'impedenza Z (verde) ha forma a U: a basse f domina X_C, ad alte f domina X_L. Al minimo, in f₀, le due reattanze si annullano a vicenda e resta Z = R.
+Grafico in basso (corrente):
+Poiché I = V/Z, quando Z è minima la corrente è massima: I_max = V/R. Il picco è la "campana di risonanza".
+Fuori da f₀ la corrente cala da entrambi i lati.
+R piccola dà un picco alto e stretto (circuito molto selettivo). R grande dà un picco basso e largo.
+Cosa succede ai tre regimi:
+f < f₀: X_C > X_L, circuito capacitivo, φ < 0, la corrente anticipa la tensione.
+f = f₀: X_L = X_C, circuito resistivo, φ = 0, Z = R, corrente massima, cos φ = 1.
+f > f₀: X_L > X_C, circuito induttivo, φ > 0, la tensione anticipa la corrente.
+Grandezze legate al grafico:
+Fattore di qualità: Q = ω₀L/R = 1/(ω₀RC) = (1/R)·√(L/C). Più è alto, più il picco è stretto.
+Larghezza di banda: Δf = f₀/Q, misurata dove la corrente scende a I_max/√2 (potenza dimezzata).
+Alla risonanza: le tensioni su L e C sono uguali in modulo e opposte, quindi si annullano. Singolarmente possono essere molto più grandi della tensione applicata (V_L = V_C = Q·V).
+Applicazione: la sintonia delle radio. Variando C (o L) si sposta f₀ sulla frequenza della stazione voluta.
+Come far salire o scendere f₀: f₀ aumenta se diminuiscono L o C, e diminuisce se aumentano.
+11. Potenza in corrente alternata
+Potenza media (attiva): P = V_eff · I_eff · cos φ = R·I_eff²
+Fattore di potenza: cos φ = R/Z
+Il termine cos φ dice quanta parte della potenza "apparente" V_eff·I_eff è davvero dissipata. Con cos φ = 1 (puro resistore o risonanza) è tutta utile. Con L o C puri, cos φ = 0 e la potenza media è nulla.
+Un cos φ basso è un problema per la rete: per la stessa potenza utile serve più corrente, quindi più perdite sui cavi. Per questo si "rifasano" i carichi.
+12. Trasformatore
+Due avvolgimenti (primario N₁, secondario N₂) su uno stesso nucleo di ferro. Funziona solo in alternata, grazie alla mutua induzione.
+V₂/V₁ = N₂/N₁
+Ideale (senza perdite): V₁·I₁ = V₂·I₂, quindi I₁/I₂ = N₂/N₁
+N₂ > N₁ eleva la tensione (e riduce la corrente). N₂ < N₁ la abbassa.
+Nel trasporto dell'energia si alza la tensione per ridurre la corrente e con essa le perdite per effetto Joule (P = R·I²).
+13. Formule da ricordare (riassunto rapido)
+Φ = BA cos θ; ε = −ΔΦ/Δt = −dΦ/dt; con N spire ε = −N dΦ/dt
+Sbarra: ε = Blv
+Autoinduzione: Φ = Li; ε = −L di/dt; L = μ₀N²A/l; U = ½Li²
+Mutua induzione: ε = −M di/dt
+RL: τ = L/R; chiusura i = i_max(1 − e^(−t/τ)); apertura i = i_max e^(−t/τ)
+ω = 2πf; i = I_max sin(ωt + φ); I_eff = I_max/√2; V_eff = V_max/√2
+Alternatore: ε = NBAω sin(ωt); ε_max = 2πf·NBA
+X_L = ωL; X_C = 1/(ωC); Z = √(R² + (X_L − X_C)²); tan φ = (X_L − X_C)/R
+Risonanza: ω₀ = 1/√(LC); f₀ = 1/(2π√(LC)); Z = R; I_max = V/R
+Q = ω₀L/R; Δf = f₀/Q
+P = V_eff I_eff cos φ = R I_eff²; cos φ = R/Z
+Trasformatore: V₂/V₁ = N₂/N₁ = I₁/I₂
