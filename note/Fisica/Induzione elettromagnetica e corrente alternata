@@ -1,4 +1,4 @@
-1. Flusso del campo magnetico
+1  Flusso del campo magnetico
 Il flusso misura quante linee di campo attraversano una superficie.
 Φ = B · A · cos θ  (unità: weber, Wb = T·m²)
 θ è l'angolo tra B e la normale alla superficie (non la superficie stessa).
