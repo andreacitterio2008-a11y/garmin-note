@@ -141,3 +141,79 @@ Risonanza: ω₀ = 1/√(LC); f₀ = 1/(2π√(LC)); Z = R; I_max = V/R
 Q = ω₀L/R; Δf = f₀/Q
 P = V_eff I_eff cos φ = R I_eff²; cos φ = R/Z
 Trasformatore: V₂/V₁ = N₂/N₁ = I₁/I₂
+Dinamo e motore elettrico
+Sono la stessa macchina usata in due versi opposti. La dinamo trasforma energia meccanica in elettrica (induzione). Il motore trasforma energia elettrica in meccanica (forza su una corrente in un campo magnetico).
+Dinamo (generatore di corrente continua)
+Principio: è un alternatore con un accorgimento in più. Una spira ruota in un campo B e, per Faraday-Neumann-Lenz, nasce la fem
+ε(t) = N·B·A·ω · sin(ωt)
+che sarebbe alternata. Per renderla di segno costante si usa il collettore a delle (commutatore).
+Componenti:
+Statore (induttore): magneti permanenti o elettromagneti che creano B.
+Rotore (indotto): la spira (o le bobine) che ruota.
+Collettore: due semianelli metallici isolati, fissati alla spira e che ruotano con lei.
+Spazzole: contatti fissi in carbone che strisciano sul collettore e portano la corrente al circuito esterno.
+Come funziona:
+Qualcosa fa girare la spira (pedale, turbina, motore).
+Il flusso Φ = BA cos(ωt) varia e nella spira nasce una fem alternata.
+Ogni mezzo giro, quando la fem cambia segno, i semianelli passano sotto l'altra spazzola. Il collegamento verso l'esterno si inverte nello stesso istante.
+Fuori dalla dinamo la corrente ha sempre lo stesso verso, ma non è costante: è pulsante (i valori seguono |sin ωt|).
+Con più bobine sfasate e un collettore a molte lamelle la corrente diventa quasi costante.
+Formule utili:
+ε_max = N·B·A·ω = 2πf·N·B·A
+Valore medio della fem raddrizzata: ε_medio = (2/π)·ε_max ≈ 0,64·ε_max
+La fem cresce con N, B, A e con la velocità di rotazione.
+Lenz in azione: la corrente indotta genera una coppia che frena la rotazione. Per tenerla in moto devi fornire lavoro meccanico: è lui che diventa energia elettrica. Non c'è energia dal nulla.
+Dinamo e alternatore: nell'alternatore il collegamento con l'esterno avviene con anelli continui, quindi la corrente resta alternata. La dinamo usa invece il collettore a delle per raddrizzarla. Oggi nelle auto si usano alternatori con raddrizzatori a diodi (più leggeri e affidabili del collettore).
+Motore elettrico (a corrente continua)
+Principio: un filo percorso da corrente i in un campo B subisce una forza (Lorentz sui fili):
+F = B · i · l · sin θ
+Con θ = 90° vale F = B·i·l. Il verso si trova con la regola della mano destra (o sinistra, secondo la convenzione): campo, corrente e forza sono a tre a tre perpendicolari.
+Come funziona una spira:
+La spira è immersa nel campo B tra due poli. I due lati lunghi sono percorsi da correnti opposte.
+Su un lato la forza è verso l'alto, sull'altro verso il basso. Le due forze formano una coppia che fa ruotare la spira.
+Momento della coppia: M = N·B·i·A·sin α, con α angolo tra B e la normale alla spira. Il momento è massimo quando la spira è parallela a B (α = 90°) e nullo quando è perpendicolare (α = 0°).
+Se la corrente non cambiasse verso, la spira si fermerebbe in posizione di equilibrio (perpendicolare a B) e oscillerebbe. Per questo c'è di nuovo il collettore: appena la spira supera quella posizione, inverte la corrente. La coppia mantiene lo stesso verso e la spira continua a girare.
+Con più spire e più lamelle la coppia diventa quasi costante.
+Componenti: gli stessi della dinamo (statore, rotore, collettore, spazzole). Cambia il verso del flusso di energia.
+Forza controelettromotrice (fondamentale):
+Mentre il rotore gira in un campo B, il suo flusso varia, quindi per Lenz nasce una fem indotta che si oppone alla tensione applicata. Un motore è quindi anche una dinamo.
+fcem: ε' = k·ω (proporzionale alla velocità di rotazione)
+Corrente nel motore: i = (V − ε')/R, con V tensione di alimentazione e R resistenza degli avvolgimenti.
+Conseguenze:
+All'avviamento ω = 0, quindi ε' = 0 e la corrente è molto alta (i = V/R). Per questo gli avviamenti sono critici e si usano reostati o limitatori.
+A regime ε' cresce, la corrente cala e si stabilizza quando la coppia motrice uguaglia la resistente.
+Sotto sforzo il motore rallenta, ε' diminuisce e la corrente aumenta. Se si blocca il rotore, i sale al massimo e può bruciare gli avvolgimenti.
+Bilancio di potenza:
+Potenza assorbita: P = V·i
+Perdita per effetto Joule: R·i²
+Potenza meccanica utile: ε'·i = V·i − R·i²
+Rendimento: η = (potenza meccanica)/(potenza elettrica assorbita)
+Dinamo e motore a confronto
+
+Dinamo
+Motore
+Energia in ingresso
+meccanica (rotazione)
+elettrica (batteria, rete)
+Energia in uscita
+elettrica
+meccanica (rotazione)
+Fenomeno chiave
+induzione: fem indotta ε = −dΦ/dt
+forza di Lorentz: F = B·i·l
+Ruolo di Lenz
+la corrente frena la rotazione
+la fcem limita la corrente
+Collettore
+raddrizza la fem alternata
+inverte la corrente per mantenere la coppia
+Motori in corrente alternata (cenni)
+Motore sincrono: il rotore (magnete) segue il campo magnetico rotante dello statore alla stessa velocità, quindi gira alla frequenza della rete.
+Motore asincrono (a induzione): lo statore genera un campo rotante. Nel rotore, per induzione, nascono correnti che producono una coppia. Il rotore gira un po' più lentamente del campo (scorrimento). È il più usato nell'industria perché semplice e robusto, senza spazzole.
+Campo magnetico rotante: si ottiene con tre bobine sfasate di 120°, alimentate dalle tre fasi sfasate di 120°.
+Idee da ricordare
+Dinamo = induzione (Faraday-Neumann-Lenz). Motore = forza di Lorentz su corrente.
+Il collettore fa due lavori diversi: nella dinamo raddrizza, nel motore inverte la corrente.
+Un motore è anche un generatore: la fcem spiega perché la corrente di avviamento è alta.
+La stessa macchina, con rotazione forzata, funziona da generatore. Alimentata, funziona da motore. Un esempio è la frenata rigenerativa delle auto elettriche.
+Se vuoi, posso aggiungerli all'ultimo riassunto in un unico documento da stampare.
